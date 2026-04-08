@@ -1,0 +1,100 @@
+.app-container {
+  width: 80%;
+}
+.header {
+  background-color: #3367d6;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+.header-image {
+  height: 25px;
+}
+.search-bar-container {
+  display: flex;
+  margin-right: 50px;
+}
+.search-img {
+  background-color: #2850a7;
+  padding: 5px 15px;
+  height: 30px;
+  border: 1px solid #ececec;
+}
+.search-bar {
+  padding: 5px 15px;
+  height: 30px;
+  background-color: #2850a7;
+  border: 1px solid #ececec;
+  width: 350px;
+}
+.bottom-container {
+  padding: 10px;
+  /* height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+.list-container {
+  box-shadow: 5px 5px 5px 5px #f8fafc;
+  padding: 10px;
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+
+  /* display: flex;
+  flex-direction: row;
+  align-items: center; /* Keeps time and text perfectly centered vertically */
+  /* padding: 10px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ececec;
+  width: 100%; */
+}
+.time-text {
+  font-size: 14px;
+  font-weight: bolder;
+  color: #475569;
+}
+.list-title-container {
+  display: flex;
+  padding: 0px 30px;
+  align-items: center;
+  /* display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-grow: 1; */
+}
+.title-text {
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 14px;
+  font-weight: bolder;
+  color: #475569;
+}
+.domain-url {
+  color: #64748b;
+  font-size: 14px;
+  padding-right: 30px;
+}
+.logo-img {
+  height: 20px;
+  width: 20px;
+}
+.delete-icon {
+  height: 20px;
+  width: 20px;
+  margin-left: auto;
+}
+.delete-button {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+}
+.empty-view {
+  color: #64748b;
+  font-size: 32px;
+}
+.un-ordered-list {
+  list-style-type: none;
+}
